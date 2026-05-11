@@ -1,0 +1,10 @@
+C:\Users\kemo\Downloads\tes\vogue-veneer-store-main\obj\Debug\net10.0\VogueVeneerStore.Backend.csproj.AssemblyReference.cache
+C:\Users\kemo\Downloads\tes\vogue-veneer-store-main\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\kemo\Downloads\tes\vogue-veneer-store-main\obj\Debug\net10.0\VogueVeneerStore.Backend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kemo\Downloads\tes\vogue-veneer-store-main\obj\Debug\net10.0\VogueVeneerStore.Backend.AssemblyInfoInputs.cache
+C:\Users\kemo\Downloads\tes\vogue-veneer-store-main\obj\Debug\net10.0\VogueVeneerStore.Backend.AssemblyInfo.cs
+C:\Users\kemo\Downloads\tes\vogue-veneer-store-main\obj\Debug\net10.0\VogueVeneerStore.Backend.csproj.CoreCompileInputs.cache
+C:\Users\kemo\Downloads\tes\vogue-veneer-store-main\obj\Debug\net10.0\VogueVeneerStore.Backend.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\kemo\Downloads\tes\vogue-veneer-store-main\obj\Debug\net10.0\VogueVeneerStore.Backend.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kemo\Downloads\tes\vogue-veneer-store-main\obj\Debug\net10.0\VogueVeneerStore.Backend.RazorAssemblyInfo.cache
+C:\Users\kemo\Downloads\tes\vogue-veneer-store-main\obj\Debug\net10.0\VogueVeneerStore.Backend.RazorAssemblyInfo.cs

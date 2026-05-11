@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 18
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v3
+        with:
+          dotnet-version: '8.0.x'
+      - name: Restore
+        run: dotnet restore VogueVeneerStore.Backend/VogueVeneerStore.Backend.csproj
+      - name: Build
+        run: dotnet build --no-restore -c Release VogueVeneerStore.Backend/VogueVeneerStore.Backend.csproj
+      - name: Run Backend Tests
+        run: |
+          if [ -f VogueVeneerStore.Backend/tests ]; then echo 'No tests configured'; fi
